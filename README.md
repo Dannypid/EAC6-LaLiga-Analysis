@@ -1,6 +1,6 @@
 # Projecte: M03 - EAC6 - Anàlisi i Predicció de La Liga
 **Autor:** Daniel Pastor Rodríguez
-**Repositori GitHub:** [https://github.com/tu-usuario/nombre-del-repo](https://github.com/tu-usuario/nombre-del-repo)
+**Repositori GitHub:** [https://github.com/Dannypid/EAC6-LaLiga-Analysis](https://github.com/Dannypid/EAC6-LaLiga-Analysis)
 
 Aquest projecte aplica tècniques de programació amb Python, anàlisi de dades (Pandas) i Machine Learning (Scikit-Learn) per analitzar i fer prediccions sobre els resultats de la lliga de futbol.
 
@@ -118,7 +118,7 @@ git init
 git add .
 git commit -m "Entrega final del projecte EAC6"
 git branch -M main
-git remote add origin <URL_DEL_TEU_REPOSITORI_DE_GITHUB>
+git remote add origin https://github.com/Dannypid/EAC6-LaLiga-Analysis
 git push -u origin main
 ```
 
