@@ -1,0 +1,6 @@
+[MASTER]
+# Para que ignore nombres de variables cortos y variables globales que suelen ser normales en Python
+disable=
+    C0103,
+    C0114,
+    C0116
